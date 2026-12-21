@@ -31,3 +31,9 @@ PerceivedComplexity:
 
 Metrics/LineLength:
   Max: 100
+
+# CI appends rubocop and base64 to the Gemfile with `bundle add`, and newer
+# Bundler versions write them in Ruby 1.9 hash syntax.
+Style/HashSyntax:
+  Exclude:
+    - 'Gemfile'
